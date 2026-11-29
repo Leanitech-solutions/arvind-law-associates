@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Breadcrumb from "../components/Breadcrumb";
+import ContactForm from "../components/ContactForm";
 
 export default function ContactPage() {
   return (
@@ -131,78 +132,7 @@ export default function ContactPage() {
                   Request a Consultation
                 </h2>
 
-                <form className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div className="md:col-span-1">
-                    <input
-                      className="w-full bg-surface text-on-surface p-4 rounded border border-outline-variant/50 focus:border-tertiary-fixed-dim outline-none transition-colors placeholder:text-on-surface-variant/70"
-                      type="text"
-                      name="name"
-                      placeholder="Full Name"
-                      required
-                    />
-                  </div>
-                  <div className="md:col-span-1">
-                    <input
-                      className="w-full bg-surface text-on-surface p-4 rounded border border-outline-variant/50 focus:border-tertiary-fixed-dim outline-none transition-colors placeholder:text-on-surface-variant/70"
-                      type="text"
-                      name="phone"
-                      placeholder="Phone Number"
-                      required
-                    />
-                  </div>
-                  <div className="md:col-span-1">
-                    <input
-                      className="w-full bg-surface text-on-surface p-4 rounded border border-outline-variant/50 focus:border-tertiary-fixed-dim outline-none transition-colors placeholder:text-on-surface-variant/70"
-                      type="email"
-                      name="email"
-                      placeholder="Email Address"
-                      required
-                    />
-                  </div>
-                  <div className="md:col-span-1">
-                    <select
-                      className="w-full bg-surface text-on-surface p-4 rounded border border-outline-variant/50 focus:border-tertiary-fixed-dim outline-none transition-colors appearance-none"
-                      name="category"
-                      required
-                      defaultValue=""
-                    >
-                      <option disabled value="">
-                        Case Category...
-                      </option>
-                      <option value="civil">Civil Litigation</option>
-                      <option value="criminal">Criminal Defense</option>
-                      <option value="corporate">
-                        Corporate & Commercial Law
-                      </option>
-                      <option value="family">Family & Matrimonial</option>
-                      <option value="property">Property & Real Estate</option>
-                      <option value="other">Other Matter</option>
-                    </select>
-                  </div>
-                  <div className="md:col-span-2">
-                    <textarea
-                      className="w-full bg-surface text-on-surface p-4 rounded border border-outline-variant/50 focus:border-tertiary-fixed-dim outline-none transition-colors min-h-[180px] resize-none placeholder:text-on-surface-variant/70"
-                      name="message"
-                      placeholder="Brief Description of Matter..."
-                      required
-                    ></textarea>
-                  </div>
-                  <div className="md:col-span-2 mt-2">
-                    <button
-                      className="bg-primary text-on-primary font-label-caps text-label-caps px-8 py-4 rounded hover:bg-surface-container-highest hover:text-primary transition-colors uppercase tracking-widest flex items-center justify-center gap-2 w-full sm:w-auto"
-                      type="submit"
-                    >
-                      Submit Request{" "}
-                      <span className="material-symbols-outlined text-[16px]">
-                        arrow_outward
-                      </span>
-                    </button>
-                    <p className="font-label-caps text-label-caps text-on-surface-variant/70 mt-6 text-sm">
-                      All information submitted is strictly confidential and
-                      protected by attorney-client privilege.
-                    </p>
-                  </div>
-                </form>
+                <ContactForm />
               </div>
             </div>
           </div>

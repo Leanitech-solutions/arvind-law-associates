@@ -1,5 +1,6 @@
 import Breadcrumb from '../components/Breadcrumb';
 import TeamSection from '../components/TeamSection';
+import QuickContactForm from '../components/QuickContactForm';
 
 export default function aboutUsPage() {
   return (
@@ -180,28 +181,7 @@ export default function aboutUsPage() {
         <div className="lg:col-span-6" >
           <div className="bg-primary text-on-primary p-10 lg:p-12 rounded-xl shadow-lg" >
             <div className="font-headline-sm text-headline-sm mb-8" >Send Us Message</div>
-            <form className="grid grid-cols-1 md:grid-cols-2 gap-6" >
-              <div className="md:col-span-1" >
-                <input className="w-full bg-on-primary/5 text-on-primary placeholder:text-on-primary/50 p-4 rounded border border-on-primary/10 focus:border-tertiary-fixed-dim outline-none transition-colors" type="text" name="name" placeholder="Your Name" />
-              </div>
-              <div className="md:col-span-1" >
-                <input className="w-full bg-on-primary/5 text-on-primary placeholder:text-on-primary/50 p-4 rounded border border-on-primary/10 focus:border-tertiary-fixed-dim outline-none transition-colors" type="email" name="email" placeholder="Email Address" />
-              </div>
-              <div className="md:col-span-1" >
-                <input className="w-full bg-on-primary/5 text-on-primary placeholder:text-on-primary/50 p-4 rounded border border-on-primary/10 focus:border-tertiary-fixed-dim outline-none transition-colors" type="text" name="phone" placeholder="Phone Number" />
-              </div>
-              <div className="md:col-span-1" >
-                <input className="w-full bg-on-primary/5 text-on-primary placeholder:text-on-primary/50 p-4 rounded border border-on-primary/10 focus:border-tertiary-fixed-dim outline-none transition-colors" type="text" name="subject" placeholder="Subject" />
-              </div>
-              <div className="md:col-span-2" >
-                <textarea className="w-full bg-on-primary/5 text-on-primary placeholder:text-on-primary/50 p-4 rounded border border-on-primary/10 focus:border-tertiary-fixed-dim outline-none transition-colors min-h-[150px] resize-none" name="message" placeholder="Message" id="message" defaultValue={""} />
-              </div>
-              <div className="md:col-span-2 mt-2" >
-                <button className="w-full bg-tertiary-fixed-dim text-on-primary font-label-caps text-label-caps px-8 py-4 rounded hover:bg-tertiary-fixed-dim/90 transition-colors uppercase tracking-widest flex items-center justify-center gap-2" type="submit">
-                  Send Message <span className="material-symbols-outlined text-[16px]">send</span>
-                </button>
-              </div>
-            </form>
+            <QuickContactForm />
           </div>
         </div>
       </div>
