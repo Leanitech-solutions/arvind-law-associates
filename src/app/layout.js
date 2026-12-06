@@ -17,8 +17,8 @@ const playfair = Playfair_Display({
 });
 
 export const metadata = {
-  title: "ARVIND LAW ASSOCIATES - Legal Chambers India",
-  description: "Advocates & Legal Consultants",
+  title: "Law Firm in Jayanagar, Bangalore | Arvind Law Associates",
+  description: "Best advocates in Bangalore. Divorce Lawyer, mutual divorce Lawyer, family Lawyer, cheque bounce Lawyer, Legal Opinion Lawyer, Property registration, cyber law.",
   icons: {
     icon: "/favicon.ico",
     apple: "/apple-icon.png",
@@ -38,7 +38,9 @@ export const metadata = {
     "quashing petition lawyer Karnataka", "High Court quashing advocate Bangalore", "criminal case quashing lawyer Karnataka", "FIR quashing advocate Bangalore", "Writ Petitions",
     "cyber crime lawyer Bangalore", "cyber crime advocate Bangalore", "cyber fraud lawyer Bangalore", "cyber crime legal consultant Bangalore",
     "online fraud lawyer Bangalore", "online financial fraud advocate Bangalore", "UPI fraud lawyer Bangalore", "cyber fraud advocate Bangalore",
-    "commercial court lawyer Bangalore", "commercial litigation advocate Bangalore", "commercial dispute lawyer Bangalore", "commercial advocate Bangalore"
+    "commercial court lawyer Bangalore", "commercial litigation advocate Bangalore", "commercial dispute lawyer Bangalore", "commercial advocate Bangalore",
+    "Divorce lawyer in Bangalore", "Check bounce lawyer in Bangalore", "Family lawyer in Jayanagar", "Mutual Divorce lawyer in Jayanagar",
+    "Property registration lawyer", "Divorce advocate", "cyber lawyer in bangalore"
   ],
 };
 

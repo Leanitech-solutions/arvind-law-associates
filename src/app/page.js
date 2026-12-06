@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import TeamSection from './components/TeamSection';
 import ReviewsSection from './components/ReviewsSection';
+import FaqSection from './components/FaqSection';
 
 export default function HomePage() {
   return (
@@ -237,7 +238,7 @@ export default function HomePage() {
           <h2 className="font-label-caps text-label-caps text-tertiary-dark uppercase mb-2 tracking-widest" >Legal Insights</h2>
           <h3 className="font-headline-md text-headline-md text-primary" >Articles &amp; Legal Updates</h3>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12" >
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12" >
           {/* Article 1 */}
           <div className="bg-surface flex flex-col" >
             <img className="w-full h-48 object-cover mb-6 rounded-lg" alt="Cyber Security" src="/assets/img/blogs/Digital Scam Alert_ UPI and Fake Arrest Threats.webp" width="400" height="192" loading="lazy" />
@@ -274,10 +275,21 @@ export default function HomePage() {
               Read More <span className="material-symbols-outlined text-[16px]"  data-icon="arrow_right_alt">arrow_right_alt</span>
             </Link>
           </div>
+          {/* Article 5 */}
+          <div className="bg-surface flex flex-col" >
+            <img className="w-full h-48 object-cover mb-6 rounded-lg" alt="Mutual Consent Divorce in Bangalore" src="/assets/img/blogs/Broken Bonds_ India’s Divorce Journey.webp" width="400" height="192" loading="lazy" />
+            <h4 className="font-headline-sm text-lg text-primary mb-3 leading-snug" >Mutual Consent Divorce in Bangalore: Step-by-Step Process, Documents and Timeline</h4>
+            <p className="text-xs text-on-surface-variant mb-4" >December 5, 2026</p>
+            <Link className="font-label-caps text-label-caps text-tertiary-dark uppercase flex items-center gap-2 hover:text-primary transition-colors mt-auto font-semibold"  href="/blogs/mutual-divorce">
+              Read More <span className="material-symbols-outlined text-[16px]"  data-icon="arrow_right_alt">arrow_right_alt</span>
+            </Link>
+          </div>
         </div>
 
       </div>
     </section>
+    {/* FAQ Section */}
+    <FaqSection />
   </main>
   {/* Footer */}
   

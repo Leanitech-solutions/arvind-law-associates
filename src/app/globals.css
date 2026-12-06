@@ -105,6 +105,7 @@
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 80px;
+    overflow-x: clip;
   }
 
   @media (min-width: 768px) {
@@ -117,6 +118,7 @@
     background-color: var(--color-background);
     color: var(--color-on-background);
     font-family: var(--font-body-md);
+    overflow-x: clip;
   }
 }
 
